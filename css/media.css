@@ -1,0 +1,286 @@
+    @media (max-width: 1200px) {
+        .form-input,
+        .form-select {
+            width: 100%;
+        }
+    }
+    
+    @media (max-width: 992px) {
+        .header-nav {
+            display: none;
+        }
+        .burger {
+            position: relative;
+            border: 1px solid currentColor;
+            border-radius: 3px;
+            display: block;
+            width: 40px;
+            height: 40px;
+            color: #3172B9;
+        }
+        .burger-line {
+            position: absolute;
+            left: 505;
+            width: 20px;
+            height: 2px;
+            border-radius: inherit;
+            background-color: currentColor;
+            transform: translateX(-50%);
+        }
+        .burger-line:nth-child(1) {
+            top: 13px;
+        }
+        .burger-line:nth-child(2) {
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .burger-line:nth-child(3) {
+            bottom: 13px;
+        }
+        .header-btn {
+            margin-right: 7px;
+            padding: 11px 21px;
+        }
+        .hero-content {
+            width: 75%;
+        }
+        .services-list {
+            --offsets: 2;
+        }
+        .clients-list {
+            --offsets: 1;
+        }
+        .footer-container {
+            flex-direction: column;
+        }
+        .footer-left {
+            margin-bottom: var(--gap);
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .services-list {
+            --offsets: 1;
+        }
+        .blog-preview-link {
+            flex-direction: column;
+        }
+        .form {
+            padding: 0;
+        }
+        .footer-nav .footer-item:not(:last-child) {
+            margin-right: 18px;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .clients-list {
+            --offsets: 0;
+        }
+        .footer-right {
+            flex-direction: column;
+        }
+        /* Pixel Perfect */
+        .header-logo {
+            width: 80px;
+        }
+        .header {
+            padding: 15.5px 1px;
+        }
+        .hero-content {
+            width: 100%;
+        }
+        .hero {
+            padding-top: 30px;
+            padding-bottom: 0;
+        }
+        .hero-title {
+            margin-bottom: 16px;
+        }
+        .hero-descr {
+            margin-bottom: 15px;
+        }
+        .hero-wrapper {
+            width: 100%;
+        }
+        .hero-btn {
+            width: 100%;
+        }
+        .section-offset {
+            padding: 62px 0;
+        }
+        .services-title {
+            text-align: left;
+        }
+        .section-title {
+            margin-bottom: 15px;
+        }
+        .section-descr {
+            margin-bottom: 15px;
+            font-size: 16px;
+            line-height: 22px;
+            text-align: left;
+            letter-spacing: 0.1px;
+        }
+         :root {
+            --gap: 15px
+        }
+        .services-list {
+            row-gap: 20px;
+        }
+        .services-item {
+            height: 222px;
+            padding: 15px;
+        }
+        .services-item-icon {
+            height: 42px;
+            margin-bottom: 14px;
+        }
+        .services-item-title {
+            font-size: 16px;
+            line-height: 130%;
+            margin-bottom: 4px;
+        }
+        .services-item-descr {
+            font-size: 12px;
+        }
+        .articles-list {
+            --offsets: 0;
+        }
+        .articles-item {
+            margin-bottom: 0;
+        }
+        .blog-preview {
+            min-height: 191px;
+        }
+        .blog-preview-link {
+            flex-direction: row;
+            align-items: center;
+        }
+        .articles-title {
+            margin-bottom: 9px;
+        }
+        .blog-preview-image {
+            flex-shrink: 0;
+            width: 86px;
+            height: 100%;
+        }
+        .blog-preview-text {
+            padding: 15px 14px;
+        }
+        .blog-preview-title {
+            margin-bottom: 0;
+        }
+        .clients-item {
+            padding: 17px 18px;
+            letter-spacing: 0;
+        }
+        .clients-avatar {
+            width: 69px;
+        }
+        .clients-name {
+            margin-bottom: -5px;
+        }
+        .contacts-list {
+            --offsets: 0;
+            gap: 34px;
+        }
+        .contacts-title {
+            margin-bottom: 14px;
+        }
+        .contacts-item {
+            padding-top: 38px;
+        }
+        .contacts-item-caption {
+            margin-bottom: 8px;
+        }
+        .join-us-title {
+            text-align: left;
+        }
+        .form-top {
+            margin-bottom: 13px;
+            flex-direction: column;
+        }
+        .form-left {
+            width: 100%;
+        }
+        .form-input,
+        .form-select {
+            padding-left: 19px;
+        }
+        .form-left {
+            margin-bottom: 18px;
+        }
+        .form-right {
+            width: 100%;
+        }
+        .form-textarea {
+            padding: 15px 19px;
+            height: 240px;
+        }
+        .form-bottom {
+            width: 100%;
+        }
+        .form-wrapper {
+            width: 100%;
+        }
+        .form-btn {
+            margin-bottom: 16px;
+            width: 100%;
+        }
+        .footer-container {
+            flex-direction: column-reverse;
+        }
+        .footer-link {
+            font-size: 15px;
+            line-height: 20px;
+        }
+        .footer-list {
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .footer-container {
+            padding: 28px 0px;
+        }
+        .footer-item:not(:last-child) {
+            margin-right: 0;
+        }
+        .footer-nav {
+            margin-right: 0;
+            margin-bottom: 27px;
+        }
+        .footer-right {
+            margin-bottom: 28px;
+            align-items: flex-start;
+        }
+        .social-item:not(:last-child) {
+            margin-right: 26px;
+        }
+        .footer-left {
+            width: 100%;
+            margin-bottom: 0;
+            flex-wrap: wrap;
+        }
+        .footer-logo {
+            margin-bottom: 26PX;
+            width: 80px;
+        }
+        .footer-copy {
+            position: relative;
+            padding: 19px 0;
+            width: 100%;
+            text-align: center;
+        }
+        .footer-copy::before {
+            content: "";
+            position: absolute;
+            left: -15px;
+            top: 0;
+            width: calc(100% + 30px);
+            height: 1px;
+            background-color: #C4C4C4;
+        }
+        .footer {
+            padding: 0;
+        }
+    }
